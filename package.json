@@ -1,0 +1,52 @@
+{
+  "name": "pulse402-arb-agent",
+  "version": "0.1.0",
+  "description": "Open-source example AI/trading agent powered by Pulse402 (https://api.pulse402.com): Polymarket vs. Kalshi spread scanner and Solana pump.fun pre-buy gatekeeper, paid per call via x402 USDC on Base with hard USD safety caps.",
+  "type": "module",
+  "bin": {
+    "pulse402-agent": "./bin/pulse402-agent.js"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./budget": "./src/budget.js",
+    "./spreads": "./src/spreads-agent.js",
+    "./gatekeeper": "./src/gatekeeper-agent.js"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "scripts": {
+    "start": "node ./bin/pulse402-agent.js",
+    "demo:spreads": "node ./bin/pulse402-agent.js spreads --dry-run",
+    "demo:gatekeeper": "node ./bin/pulse402-agent.js gatekeeper --mint So11111111111111111111111111111111111111112 --dry-run",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "x402",
+    "pulse402",
+    "polymarket",
+    "kalshi",
+    "prediction-markets",
+    "arbitrage",
+    "solana",
+    "pump-fun",
+    "ai-agent",
+    "mcp",
+    "base",
+    "usdc"
+  ],
+  "author": "Pedritos11",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pedritos11/pulse402-arb-agent.git"
+  },
+  "homepage": "https://api.pulse402.com",
+  "bugs": {
+    "url": "https://github.com/Pedritos11/pulse402-arb-agent/issues"
+  },
+  "dependencies": {
+    "pulse402-mcp": "^0.1.0"
+  }
+}
